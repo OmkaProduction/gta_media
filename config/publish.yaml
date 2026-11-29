@@ -11,7 +11,7 @@ buffer:
   timezone: Europe/Warsaw
   times: ["18:00", "21:00"]   # 2 a day (25.11: fewer, stronger posts after YouTube stopped pushing 4/day)
   days_ahead: 1
-  priority: [dom]           # these streamers' clips take free posting times first (Dom's campaign pays per view)
+  priority: [dom, sypherpk] # these streamers' clips take free posting times first (Dom's campaign pays per view)
   channels:
     - id: 6aff8bbaece6dfde5f285eb4   # YouTube "Future Shock" (one shared channel for all campaign clips)
       service: youtube

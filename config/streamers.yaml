@@ -65,6 +65,34 @@ streamers:
       Reach campaign. Clix must be the main focus. Never portray Clix negatively.
       No logos. English only. Mention Clix by name in the hook.
 
+  - id: yourrage
+    platform: twitch
+    channel: yourragegaming
+    videos_url: https://www.twitch.tv/yourragegaming/videos?filter=archives&sort=time
+    since: 2026-11-18
+    credit: "YourRAGE on Twitch"
+    hashtags: ["#YourRAGE", "#GTA6"]
+    cta: "YourRAGE live on twitch.tv/yourragegaming"
+    notes: >
+      Content Rewards YourRAGE pool (added 2026-11-29, still playing GTA 6 story mode).
+      His streams mix Twitter/YouTube reacts with GTA 6: clip only the GTA 6 part.
+      YourRAGE must be the main focus. Never portray him negatively. No logos.
+      English only. Mention YourRAGE by name in the hook. No story spoilers without a warning.
+
+  - id: sypherpk
+    platform: twitch
+    channel: sypherpk
+    videos_url: https://www.twitch.tv/sypherpk/videos?filter=archives&sort=time
+    since: 2026-11-18
+    credit: "SypherPK on Twitch"
+    hashtags: ["#SypherPK", "#GTA6"]
+    cta: "SypherPK live on twitch.tv/sypherpk"
+    notes: >
+      Content Rewards SypherPK campaign, $2 per 1K views (added 2026-11-29).
+      Only his GTA 6 VODs (he went back to Fortnite after finishing the story).
+      SypherPK must be the main focus. Keep it family friendly. Never portray him negatively.
+      No logos. English only. Mention SypherPK by name in the hook. No story spoilers without a warning.
+
   - id: tomo
     platform: youtube
     channel: Tomovids
