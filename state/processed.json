@@ -138,6 +138,15 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-01T19:00": "20261130-yourrage-01-yourrage-catches-a-t-posing-npc-glitch-m.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-01T22:00": "20261130-yourrage-02-yourrage-gets-wasted-by-the-enemy-he-tho.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-02T13:00": "20261130-yourrage-03-gta-6-lets-you-people-watch-and-yourrage.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-02T16:00": "20261130-sypherpk-01-sypherpk-catches-a-gta-6-npc-with-the-wo.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-02T19:00": "20261130-sypherpk-02-sypherpk-admits-gta-6-gave-him-trust-iss.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-02T22:00": "20261130-sypherpk-03-sypherpk-loves-gta-6-so-much-he-made-thi.mp4",
+  "sypherpk:v2933221067": {
+    "finished": true,
+    "offset": 17703.4,
+    "processed": "2026-11-30T11:17:14.408999+00:00",
+    "url": "https://www.twitch.tv/videos/2933221067"
+  },
   "sypherpk:v2934373999": {
     "finished": true,
     "offset": 1232.0,
@@ -155,5 +164,11 @@
     "offset": 27532.1,
     "processed": "2026-11-30T00:18:08.192684+00:00",
     "url": "https://www.twitch.tv/videos/2943926244"
+  },
+  "yourrage:v2944941080": {
+    "finished": false,
+    "offset": 20652.0,
+    "processed": "2026-11-30T10:53:21.876529+00:00",
+    "url": "https://www.twitch.tv/videos/2944941080"
   }
 }
