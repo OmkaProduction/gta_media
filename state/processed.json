@@ -114,6 +114,8 @@
   "slot:2026-11-30T21:00": "20261129-sypherpk-02-sypherpk-won-t-cover-his-hair-with-a-hat.mp4",
   "slot:2026-12-01T18:00": "20261129-yourrage-01-yourrage-can-t-get-past-theodopolis-in-g.mp4",
   "slot:2026-12-01T21:00": "20261129-yourrage-02-yourrage-calls-it-a-good-escape-right-as.mp4",
+  "slot:2026-12-02T18:00": "20261201-yourrage-01-yourrage-punches-a-car-window-open-then-.mp4",
+  "slot:2026-12-02T21:00": "20261201-yourrage-02-yourrage-begs-jason-for-help-when-a-gta-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T13:00": "20261125-lacy-01-lacy-lets-chat-decide-if-he-robs-the-ban.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T16:00": "20261125-lacy-02-lacy-is-baffled-by-this-gta-6-bank-vault.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T19:00": "20261125-lacy-03-lacy-already-knows-this-chatter-is-going.mp4",
@@ -141,6 +143,15 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-02T16:00": "20261130-sypherpk-01-sypherpk-catches-a-gta-6-npc-with-the-wo.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-02T19:00": "20261130-sypherpk-02-sypherpk-admits-gta-6-gave-him-trust-iss.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-02T22:00": "20261130-sypherpk-03-sypherpk-loves-gta-6-so-much-he-made-thi.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-03T13:00": "20261201-yourrage-01-yourrage-punches-a-car-window-open-then-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-03T16:00": "20261201-yourrage-02-yourrage-begs-jason-for-help-when-a-gta-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-03T19:00": "20261201-yourrage-03-gta-6-police-radio-calls-out-yourrage-s-.mp4",
+  "sypherpk:v2931627858": {
+    "finished": true,
+    "offset": 15017.6,
+    "processed": "2026-12-01T11:15:34.046684+00:00",
+    "url": "https://www.twitch.tv/videos/2931627858"
+  },
   "sypherpk:v2932633468": {
     "finished": true,
     "offset": 7387.7,
@@ -164,6 +175,12 @@
     "offset": 20592.2,
     "processed": "2026-11-29T20:59:14.215192+00:00",
     "url": "https://www.twitch.tv/videos/2940627025"
+  },
+  "yourrage:v2941037224": {
+    "finished": false,
+    "offset": 21600.0,
+    "processed": "2026-12-01T11:09:26.700263+00:00",
+    "url": "https://www.twitch.tv/videos/2941037224"
   },
   "yourrage:v2943926244": {
     "finished": true,
