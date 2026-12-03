@@ -116,6 +116,10 @@
   "slot:2026-12-01T21:00": "20261129-yourrage-02-yourrage-calls-it-a-good-escape-right-as.mp4",
   "slot:2026-12-02T18:00": "20261201-yourrage-01-yourrage-punches-a-car-window-open-then-.mp4",
   "slot:2026-12-02T21:00": "20261201-yourrage-02-yourrage-begs-jason-for-help-when-a-gta-.mp4",
+  "slot:2026-12-03T18:00": "20261203-sypherpk-01-sypherpk-let-someone-play-his-gta-6-save.mp4",
+  "slot:2026-12-03T21:00": "20261203-sypherpk-02-sypherpk-gets-thrown-out-of-the-car-in-g.mp4",
+  "slot:2026-12-04T18:00": "20261203-sypherpk-03-sypherpk-thinks-jason-got-jealous-in-gta.mp4",
+  "slot:2026-12-04T21:00": "20261203-yourrage-01-yourrage-s-gta-6-photo-op-goes-wrong-in-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T13:00": "20261125-lacy-01-lacy-lets-chat-decide-if-he-robs-the-ban.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T16:00": "20261125-lacy-02-lacy-is-baffled-by-this-gta-6-bank-vault.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T19:00": "20261125-lacy-03-lacy-already-knows-this-chatter-is-going.mp4",
@@ -146,6 +150,12 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-03T13:00": "20261201-yourrage-01-yourrage-punches-a-car-window-open-then-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-03T16:00": "20261201-yourrage-02-yourrage-begs-jason-for-help-when-a-gta-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-03T19:00": "20261201-yourrage-03-gta-6-police-radio-calls-out-yourrage-s-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-03T22:00": "20261203-sypherpk-01-sypherpk-let-someone-play-his-gta-6-save.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-04T13:00": "20261203-sypherpk-02-sypherpk-gets-thrown-out-of-the-car-in-g.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-04T16:00": "20261203-sypherpk-03-sypherpk-thinks-jason-got-jealous-in-gta.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-04T19:00": "20261203-yourrage-01-yourrage-s-gta-6-photo-op-goes-wrong-in-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-04T22:00": "20261203-yourrage-02-yourrage-gets-shot-at-for-no-reason-in-g.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-05T13:00": "20261203-yourrage-03-chat-tells-yourrage-to-press-l3-to-lean-.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -176,10 +186,16 @@
     "processed": "2026-11-29T20:59:14.215192+00:00",
     "url": "https://www.twitch.tv/videos/2940627025"
   },
+  "sypherpk:v2947660727": {
+    "finished": true,
+    "offset": 14854.8,
+    "processed": "2026-12-03T11:47:05.820829+00:00",
+    "url": "https://www.twitch.tv/videos/2947660727"
+  },
   "yourrage:v2941037224": {
-    "finished": false,
-    "offset": 21600.0,
-    "processed": "2026-12-01T11:09:26.700263+00:00",
+    "finished": true,
+    "offset": 29091.8,
+    "processed": "2026-12-03T11:39:15.161031+00:00",
     "url": "https://www.twitch.tv/videos/2941037224"
   },
   "yourrage:v2943926244": {
