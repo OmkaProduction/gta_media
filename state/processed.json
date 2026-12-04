@@ -120,6 +120,8 @@
   "slot:2026-12-03T21:00": "20261203-sypherpk-02-sypherpk-gets-thrown-out-of-the-car-in-g.mp4",
   "slot:2026-12-04T18:00": "20261203-sypherpk-03-sypherpk-thinks-jason-got-jealous-in-gta.mp4",
   "slot:2026-12-04T21:00": "20261203-yourrage-01-yourrage-s-gta-6-photo-op-goes-wrong-in-.mp4",
+  "slot:2026-12-05T18:00": "20261204-yourrage-01-yourrage-is-shocked-gta-6-lets-him-switc.mp4",
+  "slot:2026-12-05T21:00": "20261204-yourrage-02-yourrage-keeps-asking-for-more-in-this-w.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T13:00": "20261125-lacy-01-lacy-lets-chat-decide-if-he-robs-the-ban.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T16:00": "20261125-lacy-02-lacy-is-baffled-by-this-gta-6-bank-vault.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T19:00": "20261125-lacy-03-lacy-already-knows-this-chatter-is-going.mp4",
@@ -156,6 +158,9 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-04T19:00": "20261203-yourrage-01-yourrage-s-gta-6-photo-op-goes-wrong-in-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-04T22:00": "20261203-yourrage-02-yourrage-gets-shot-at-for-no-reason-in-g.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-05T13:00": "20261203-yourrage-03-chat-tells-yourrage-to-press-l3-to-lean-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-05T16:00": "20261204-yourrage-01-yourrage-is-shocked-gta-6-lets-him-switc.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-05T19:00": "20261204-yourrage-02-yourrage-keeps-asking-for-more-in-this-w.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-05T22:00": "20261204-yourrage-03-yourrage-tricks-gta-6-npcs-into-fighting.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -191,6 +196,12 @@
     "offset": 14854.8,
     "processed": "2026-12-03T11:47:05.820829+00:00",
     "url": "https://www.twitch.tv/videos/2947660727"
+  },
+  "yourrage:v2939983603": {
+    "finished": false,
+    "offset": 21600.0,
+    "processed": "2026-12-04T08:15:38.372051+00:00",
+    "url": "https://www.twitch.tv/videos/2939983603"
   },
   "yourrage:v2941037224": {
     "finished": true,
