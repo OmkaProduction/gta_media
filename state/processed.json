@@ -161,6 +161,9 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-05T16:00": "20261204-yourrage-01-yourrage-is-shocked-gta-6-lets-him-switc.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-05T19:00": "20261204-yourrage-02-yourrage-keeps-asking-for-more-in-this-w.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-05T22:00": "20261204-yourrage-03-yourrage-tricks-gta-6-npcs-into-fighting.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-06T13:00": "20261204-yourrage-01-yourrage-realizes-gta-6-just-dropped-him.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-06T16:00": "20261204-yourrage-02-yourrage-gives-this-gta-6-guy-a-second-c.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-06T19:00": "20261204-yourrage-03-yourrage-can-t-figure-out-why-gta-6-keep.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -198,9 +201,9 @@
     "url": "https://www.twitch.tv/videos/2947660727"
   },
   "yourrage:v2939983603": {
-    "finished": false,
-    "offset": 21600.0,
-    "processed": "2026-12-04T08:15:38.372051+00:00",
+    "finished": true,
+    "offset": 29677.0,
+    "processed": "2026-12-04T17:07:26.945392+00:00",
     "url": "https://www.twitch.tv/videos/2939983603"
   },
   "yourrage:v2941037224": {
