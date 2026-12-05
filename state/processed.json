@@ -124,6 +124,8 @@
   "slot:2026-12-05T21:00": "20261204-yourrage-02-yourrage-keeps-asking-for-more-in-this-w.mp4",
   "slot:2026-12-06T18:00": "20261205-yourrage-01-yourrage-says-this-gta-6-npc-talks-like-.mp4",
   "slot:2026-12-06T21:00": "20261205-yourrage-01-yourrage-kicks-an-npc-off-the-chest-fly-.mp4",
+  "slot:2026-12-07T18:00": "20261205-yourrage-01-yourrage-gets-blindsided-in-gta-6-and-re.mp4",
+  "slot:2026-12-07T21:00": "20261205-yourrage-02-yourrage-finds-a-spot-in-gta-6-that-look.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T13:00": "20261125-lacy-01-lacy-lets-chat-decide-if-he-robs-the-ban.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T16:00": "20261125-lacy-02-lacy-is-baffled-by-this-gta-6-bank-vault.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-11-26T19:00": "20261125-lacy-03-lacy-already-knows-this-chatter-is-going.mp4",
@@ -171,6 +173,8 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-07T16:00": "20261205-yourrage-02-yourrage-can-t-believe-the-gta-6-street-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-07T19:00": "20261205-yourrage-01-yourrage-s-gta-6-escape-falls-apart-on-t.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-07T22:00": "20261205-yourrage-02-yourrage-gets-an-insurance-robocall-in-t.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-08T13:00": "20261205-yourrage-01-yourrage-gets-blindsided-in-gta-6-and-re.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-08T16:00": "20261205-yourrage-02-yourrage-finds-a-spot-in-gta-6-that-look.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -208,9 +212,9 @@
     "url": "https://www.twitch.tv/videos/2947660727"
   },
   "yourrage:v2936874294": {
-    "finished": false,
-    "offset": 21600.0,
-    "processed": "2026-12-05T17:30:24.216029+00:00",
+    "finished": true,
+    "offset": 29207.0,
+    "processed": "2026-12-05T23:22:14.946836+00:00",
     "url": "https://www.twitch.tv/videos/2936874294"
   },
   "yourrage:v2937998841": {
