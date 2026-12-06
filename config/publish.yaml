@@ -13,8 +13,9 @@ buffer:
   days_ahead: 1
   priority: [dom, sypherpk] # these streamers' clips take free posting times first (Dom's campaign pays per view)
   channels:
-    - id: 6aff8bbaece6dfde5f285eb4   # YouTube "Future Shock" (one shared channel for all campaign clips)
-      service: youtube
+    # YouTube paused 6.12 (Jakub: no profit). To resume, uncomment these two lines.
+    # - id: 6aff8bbaece6dfde5f285eb4   # YouTube "GTA 6 Moments" (one shared channel for all campaign clips)
+    #   service: youtube
     - id: 6b075d598541f09ecba4c6b0   # Facebook page "GTA Moments OMK", posted as Reels
       service: facebook
       # its own posting times: big push at the start, 4 Reels a day (25.11, Jakub: at least 3 a day).
