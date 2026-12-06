@@ -175,6 +175,7 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-07T22:00": "20261205-yourrage-02-yourrage-gets-an-insurance-robocall-in-t.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-08T13:00": "20261205-yourrage-01-yourrage-gets-blindsided-in-gta-6-and-re.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-08T16:00": "20261205-yourrage-02-yourrage-finds-a-spot-in-gta-6-that-look.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-08T19:00": "20261206-yourrage-01-yourrage-finds-out-gta-6-tracks-your-cha.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -210,6 +211,12 @@
     "offset": 14854.8,
     "processed": "2026-12-03T11:47:05.820829+00:00",
     "url": "https://www.twitch.tv/videos/2947660727"
+  },
+  "yourrage:v2935679784": {
+    "finished": false,
+    "offset": 21600.0,
+    "processed": "2026-12-06T04:08:29.384283+00:00",
+    "url": "https://www.twitch.tv/videos/2935679784"
   },
   "yourrage:v2936874294": {
     "finished": true,
