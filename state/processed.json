@@ -178,6 +178,9 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-08T19:00": "20261206-yourrage-01-yourrage-finds-out-gta-6-tracks-your-cha.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-08T22:00": "20261206-yourrage-01-yourrage-gets-launched-off-his-dirt-bike.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-09T13:00": "20261209-yourrage-01-yourrage-fully-becomes-jason-during-the-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-09T19:00": "20261209-yourrage-01-lucia-goes-flying-in-a-gta-6-brawl-and-y.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-09T22:00": "20261209-yourrage-02-yourrage-sends-a-gta-6-npc-flying-into-a.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-10T13:00": "20261209-yourrage-03-yourrage-begs-a-gta-6-npc-for-his-basket.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -263,9 +266,9 @@
     "url": "https://www.twitch.tv/videos/2946767020"
   },
   "yourrage:v2947662945": {
-    "finished": false,
-    "offset": 21600.0,
-    "processed": "2026-12-09T11:17:51.626432+00:00",
+    "finished": true,
+    "offset": 27015.1,
+    "processed": "2026-12-09T16:48:00.800078+00:00",
     "url": "https://www.twitch.tv/videos/2947662945"
   }
 }
