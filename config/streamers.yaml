@@ -73,6 +73,8 @@ streamers:
     credit: "YourRAGE on Twitch"
     hashtags: ["#YourRAGE", "#GTA6"]
     cta: "YourRAGE live on twitch.tv/yourragegaming"
+    # 8.12 his GTA 6 VOD titles switched to "GTA STORY MODE" (no "6"), so match that too
+    title_keywords: ["gta 6", "gta vi", "gta6", "gtavi", "gta story"]
     notes: >
       Content Rewards YourRAGE pool (added 2026-11-29, still playing GTA 6 story mode).
       His streams mix Twitter/YouTube reacts with GTA 6: clip only the GTA 6 part.
