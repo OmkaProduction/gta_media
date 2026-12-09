@@ -78,6 +78,15 @@ a game detail so realistic or so silly it makes you ask "did Rockstar really do 
 not only in what the streamer says, and the whole thing fits in about 15-25 seconds. Rank this kind of on-screen moment
 (with the streamer's reaction to it) above moments that are funny only because of talk with chat.
 
+ACTION FIRST (owner's brief, 9.12): the channel wants exciting, engaging clips full of action. Rank highest:
+police chases, car chases, heists and robberies, shootouts, explosions, crashes, stunts and big jumps, escapes,
+wild NPC fights, anything where the screen is moving fast and the streamer is reacting loudly to it.
+The streamer's genuine reaction (yelling, laughing, panicking, celebrating) to that action is what makes the clip.
+Each candidate has three frames (a few seconds before, at, and after its loudest second): use them to judge whether
+the game is in motion. Skip candidates where the character is standing, walking around or idling while the streamer
+just talks, calm driving, menus, phone or map screens, character customisation and shopping. If the frames show
+no action, choose that moment only when its on-screen payoff is exceptional. Return fewer clips rather than talky ones.
+
 Skip: moments that need context the viewer does not have, dead air, menu screens, long story cutscenes, ending or major story spoilers, NSFW content, and anything that makes the streamer look bad.
 
 For each clip you choose:
@@ -146,24 +155,29 @@ def fallback_plans(streamer: Streamer, candidates: list[Candidate], words: list[
     return sorted(plans, key=lambda p: p.start)
 
 
-def _content(prompt: str, frames: list[Path | None] | None) -> list[dict] | str:
-    if not frames or not any(frames):
+def _content(prompt: str, frames: list | None) -> list[dict] | str:
+    """frames: per candidate, one Path, a list of Paths (before/at/after the peak), or None."""
+    groups = [[f for f in (g if isinstance(g, list) else [g]) if f] for g in (frames or [])]
+    if not any(groups):
         return prompt
     blocks: list[dict] = [{"type": "text", "text": prompt}]
-    for i, frame in enumerate(frames):
-        if frame is None:
+    for i, group in enumerate(groups):
+        if not group:
             blocks.append({"type": "text", "text": f"Candidate {i}: no frame available."})
             continue
-        blocks.append({"type": "text", "text": f"Candidate {i}: frame at its loudest second."})
-        blocks.append({"type": "image", "source": {
-            "type": "base64", "media_type": "image/jpeg",
-            "data": base64.b64encode(Path(frame).read_bytes()).decode("ascii"),
-        }})
+        label = "frame at its loudest second" if len(group) == 1 else \
+            f"{len(group)} frames in time order around its loudest second"
+        blocks.append({"type": "text", "text": f"Candidate {i}: {label}."})
+        for frame in group:
+            blocks.append({"type": "image", "source": {
+                "type": "base64", "media_type": "image/jpeg",
+                "data": base64.b64encode(Path(frame).read_bytes()).decode("ascii"),
+            }})
     return blocks
 
 
 def select_clips(streamer: Streamer, candidates: list[Candidate], words: list[Word], count: int,
-                 frames: list[Path | None] | None = None) -> list[ClipPlan]:
+                 frames: list | None = None) -> list[ClipPlan]:
     if not candidates:
         return []
     if not os.environ.get("ANTHROPIC_API_KEY"):

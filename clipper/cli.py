@@ -67,8 +67,11 @@ def process_vod(streamer: Streamer, vod: sources.Vod, work: Path, out: Path, dry
     candidates = [analysis.Candidate(c.peak + chunk.start, c.start + chunk.start, c.end + chunk.start, c.score, c.chat)
                   for c in candidates]
 
-    frames = sources.grab_frames(vod.download_url, [c.peak for c in candidates], vod_dir / "frames")
-    print(f"[{streamer.id}] {sum(f is not None for f in frames)}/{len(frames)} frames for the clip picker")
+    # three stills per moment (before, at and after the peak) so the picker can tell action from standing and talking
+    times = [min(max(c.peak + d, c.start), c.end) for c in candidates for d in (-6, 0, 6)]
+    flat = sources.grab_frames(vod.download_url, times, vod_dir / "frames")
+    frames = [flat[i:i + 3] for i in range(0, len(flat), 3)]
+    print(f"[{streamer.id}] {sum(f is not None for f in flat)}/{len(flat)} frames for the clip picker")
     plans = select.select_clips(streamer, candidates, words, streamer.clips_per_vod, frames=frames)
     print(f"[{streamer.id}] selected {len(plans)} clips")
 
