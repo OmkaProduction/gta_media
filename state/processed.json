@@ -55,8 +55,8 @@
   },
   "emiru:v2954112390": {
     "finished": false,
-    "offset": 4910.0,
-    "processed": "2026-12-09T22:24:07.208595+00:00",
+    "offset": 26510.0,
+    "processed": "2026-12-10T10:01:39.010464+00:00",
     "url": "https://www.twitch.tv/videos/2954112390"
   },
   "lacy:v2930061578": {
@@ -205,6 +205,8 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-11T13:00": "20261209-emiru-02-emiru-blew-up-the-gate-earlier-for-the-p.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-11T16:00": "20261209-emiru-03-emiru-s-heart-stops-during-a-wild-gta-6-.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-11T19:00": "20261209-emiru-04-emiru-s-gta-6-safe-heist-turns-into-a-de.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-11T22:00": "20261210-yourrage-02-yourrage-s-gta-6-motorcycle-ride-goes-ho.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T13:00": "20261210-yourrage-03-yourrage-launches-a-supercar-into-the-sk.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -294,5 +296,11 @@
     "offset": 27015.1,
     "processed": "2026-12-09T16:48:00.800078+00:00",
     "url": "https://www.twitch.tv/videos/2947662945"
+  },
+  "yourrage:v2954391037": {
+    "finished": false,
+    "offset": 15566.3,
+    "processed": "2026-12-10T09:54:15.252988+00:00",
+    "url": "https://www.twitch.tv/videos/2954391037"
   }
 }
