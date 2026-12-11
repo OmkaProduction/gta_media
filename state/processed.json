@@ -54,9 +54,9 @@
     "url": "https://www.twitch.tv/videos/2952391742"
   },
   "emiru:v2954112390": {
-    "finished": false,
-    "offset": 26510.0,
-    "processed": "2026-12-10T10:01:39.010464+00:00",
+    "finished": true,
+    "offset": 34990.0,
+    "processed": "2026-12-11T00:32:34.070048+00:00",
     "url": "https://www.twitch.tv/videos/2954112390"
   },
   "lacy:v2930061578": {
@@ -207,6 +207,13 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-11T19:00": "20261209-emiru-04-emiru-s-gta-6-safe-heist-turns-into-a-de.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-11T22:00": "20261210-yourrage-02-yourrage-s-gta-6-motorcycle-ride-goes-ho.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-12T13:00": "20261210-yourrage-03-yourrage-launches-a-supercar-into-the-sk.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T16:00": "20261211-emiru-01-emiru-gets-chased-through-the-dark-by-gt.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T19:00": "20261211-yourrage-01-yourrage-gets-wrecked-by-traffic-and-sin.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T22:00": "20261211-emiru-02-emiru-s-cat-steps-on-the-controller-in-t.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T13:00": "20261211-yourrage-02-yourrage-throws-hands-with-a-random-npc-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T16:00": "20261211-emiru-03-emiru-brags-about-her-stolen-car-in-gta-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T19:00": "20261211-yourrage-03-yourrage-drags-them-out-of-the-car-and-s.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T22:00": "20261211-yourrage-04-yourrage-gets-wild-right-in-front-of-the.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -298,9 +305,9 @@
     "url": "https://www.twitch.tv/videos/2947662945"
   },
   "yourrage:v2954391037": {
-    "finished": false,
-    "offset": 15566.3,
-    "processed": "2026-12-10T09:54:15.252988+00:00",
+    "finished": true,
+    "offset": 26358.6,
+    "processed": "2026-12-11T00:20:25.179682+00:00",
     "url": "https://www.twitch.tv/videos/2954391037"
   }
 }
