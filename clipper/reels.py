@@ -78,6 +78,7 @@ class Recording:
     width: int
     height: int
     audio_tracks: int
+    crop: str = ""   # "w:h:x:y" when the recording has black borders (e.g. a screen capture of a window)
 
     @property
     def has_mic(self) -> bool:
@@ -95,6 +96,27 @@ def probe(path: Path) -> Recording:
     duration = float(info.get("format", {}).get("duration") or video.get("duration") or 0)
     return Recording(path, duration, int(video["width"]), int(video["height"]),
                      sum(1 for s in streams if s.get("codec_type") == "audio"))
+
+
+def detect_crop(rec: Recording, samples: int = 5) -> str:
+    """Black borders around the picture (cropdetect at a few points); "" when there are none."""
+    found = []
+    for k in range(samples):
+        t = rec.duration * (k + 1) / (samples + 1)
+        err = subprocess.run(["ffmpeg", "-v", "info", "-ss", f"{t:.1f}", "-i", str(rec.path), "-t", "2", "-an",
+                              "-vf", "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
+        hits = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", err)
+        if hits:
+            found.append(tuple(int(v) for v in hits[-1]))
+    if not found:
+        return ""
+    # the largest box seen, so a dark scene never crops real picture
+    x, y = min(f[2] for f in found), min(f[3] for f in found)
+    w = max(f[2] + f[0] for f in found) - x
+    h = max(f[3] + f[1] for f in found) - y
+    if w >= rec.width - 8 and h >= rec.height - 8:
+        return ""
+    return f"{w - w % 2}:{h - h % 2}:{x}:{y}"
 
 
 def track_loudness(rec: Recording, track: int, work: Path) -> np.ndarray:
@@ -398,15 +420,17 @@ def build_ass(plan: ReelPlan, layout: str, words: list | None = None) -> str:
     return "\n".join(lines) + "\n"
 
 
-def filter_graph(layout: str, ass: Path, duration: float, punch: float | None, has_audio: int) -> tuple[str, list[str]]:
+def filter_graph(layout: str, ass: Path, duration: float, punch: float | None, has_audio: int,
+                 crop: str = "") -> tuple[str, list[str]]:
     z = render.zoom_expr(duration, punch)
+    pre = f"crop={crop}," if crop else ""
     subs = "subtitles=filename='{}'".format(str(ass).replace("\\", "/").replace("'", r"\'").replace(":", r"\:"))
     bar = render.progress_bar(duration)
     if layout == "meme":
-        video = (f"[0:v]scale=w=-2:h='trunc({MEME_GAME_H}*({z})/2)*2':eval=frame,crop={W}:{MEME_GAME_H},"
+        video = (f"[0:v]{pre}scale=w=-2:h='trunc({MEME_GAME_H}*({z})/2)*2':eval=frame,crop={W}:{MEME_GAME_H},"
                  f"pad={W}:{H}:0:{MEME_TOP}:white,setsar=1,{subs}{bar}[v]")
     else:
-        video = f"[0:v]scale=w=-2:h='trunc({H}*({z})/2)*2':eval=frame,crop={W}:{H},setsar=1,{subs}{bar}[v]"
+        video = f"[0:v]{pre}scale=w=-2:h='trunc({H}*({z})/2)*2':eval=frame,crop={W}:{H},setsar=1,{subs}{bar}[v]"
     maps = ["-map", "[v]"]
     if has_audio >= 2:
         # game + mic (the voice a little louder), then one loudness target for every reel
@@ -421,7 +445,8 @@ def filter_graph(layout: str, ass: Path, duration: float, punch: float | None, h
 def render_reel(rec: Recording, plan: ReelPlan, layout: str, ass: Path, dest: Path) -> Path:
     duration = plan.end - plan.start
     graph, maps = filter_graph(layout, ass, duration,
-                               (plan.punch - plan.start) if plan.punch is not None else None, rec.audio_tracks)
+                               (plan.punch - plan.start) if plan.punch is not None else None, rec.audio_tracks,
+                               rec.crop)
     dest.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-ss", f"{plan.start:.2f}", "-t", f"{duration:.2f}", "-i", str(rec.path),
@@ -455,7 +480,9 @@ def post_caption(game: Game, plan: ReelPlan) -> str:
 
 def process(rec_path: Path, game: Game, out: Path, work: Path, number: int, limit: int, dry_run: bool) -> list[str]:
     rec = probe(rec_path)
-    print(f"{rec_path.name}: {rec.duration:.0f} s, {rec.width}x{rec.height}, {rec.audio_tracks} audio track(s)")
+    rec.crop = detect_crop(rec)
+    print(f"{rec_path.name}: {rec.duration:.0f} s, {rec.width}x{rec.height}, {rec.audio_tracks} audio track(s)"
+          + (f", black borders cropped to {rec.crop}" if rec.crop else ""))
     work.mkdir(parents=True, exist_ok=True)
     game_loud = track_loudness(rec, 0, work) if rec.audio_tracks else None
     mic_loud = track_loudness(rec, 1, work) if rec.has_mic else None
