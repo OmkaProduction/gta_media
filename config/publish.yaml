@@ -18,6 +18,8 @@ buffer:
     #   service: youtube
     - id: 6b075d598541f09ecba4c6b0   # Facebook page "GTA Moments OMK", posted as Reels
       service: facebook
+      # 12.12 Jakub: the page switches to own Cyberpunk gameplay; streamer clips no longer go here
+      streamers: [cyberpunk, gta6]
       # its own posting times: big push at the start, 4 Reels a day (25.11, Jakub: at least 3 a day).
       # Clips that already went to YouTube are fine here; each channel fills its own times.
       times: ["13:00", "16:00", "19:00", "22:00"]
