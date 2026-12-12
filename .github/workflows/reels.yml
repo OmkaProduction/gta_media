@@ -1,0 +1,103 @@
+name: Reels
+
+# Own gameplay recordings -> vertical reels (python -m clipper.reels).
+# Put the recordings in a Google Drive folder shared as "Anyone with the link", paste the
+# link here and run. Reels land on the `clips` branch as reels-<run id>/ (mp4 + post text +
+# REVIEW.md) and as a run artifact. With "publish" ticked they are also queued in Buffer.
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Google Drive folder/file link (shared: anyone with the link) or a direct download URL"
+        required: true
+      game:
+        description: "Game id from config/games.yaml"
+        required: false
+        default: "cyberpunk"
+      max_reels:
+        description: "Most reels in total"
+        required: false
+        default: "8"
+      publish:
+        description: "Queue the reels in Buffer (Facebook) right away"
+        type: boolean
+        default: false
+
+concurrency:
+  group: clipper
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt gdown
+
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+
+      - name: Download recordings
+        env:
+          LINK: ${{ inputs.link }}
+        run: |
+          mkdir -p in
+          case "$LINK" in
+            *drive.google.com/drive/folders/*) gdown --folder --remaining-ok -O in "$LINK" ;;
+            *drive.google.com*|*docs.google.com*) (cd in && gdown --fuzzy "$LINK") ;;
+            *) curl -fL --retry 3 -o "in/$(basename "${LINK%%\?*}")" "$LINK" ;;
+          esac
+          find in -type f -exec ls -la {} \;
+
+      - name: Make reels
+        env:
+          PYTHONUNBUFFERED: "1"
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GAME: ${{ inputs.game }}
+          MAX_REELS: ${{ inputs.max_reels }}
+        run: python -m clipper.reels in --game "$GAME" --max-reels "$MAX_REELS" --out out
+
+      - name: Upload reels for review
+        if: always() && hashFiles('out/*.mp4') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_number }}
+          path: out/
+          retention-days: 14
+
+      - name: Copy reels to the clips branch
+        id: share
+        if: hashFiles('out/*.mp4') != ''
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/push_clips.sh out "reels-${{ github.run_id }}"
+
+      - name: Queue reels in Buffer
+        if: inputs.publish && steps.share.outcome == 'success'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          scripts/refresh_slots.sh
+          python -m clipper.publish out "reels-${{ github.run_id }}"
+
+      - name: Remember queued reels
+        if: inputs.publish
+        run: scripts/save_state.sh

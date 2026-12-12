@@ -1,0 +1,50 @@
+# Own gameplay recordings (OBS / ShadowPlay) turned into vertical reels: python -m clipper.reels
+# One entry per game. The id goes into file names (<date>-<id>-NN-<slug>.mp4), so publishing
+# (config/publish.yaml, `streamers:` filter) can tell the games apart.
+#
+# Fields:
+#   name          game name shown to the clip picker and in captions
+#   hashtags      first line of hashtags in the post caption
+#   cta           last line of the caption
+#   language      language of the voice commentary on the mic track (whisper); captions on screen
+#                 and post text are written in `caption_language`
+#   caption_language  en | pl
+#   layout        meme (white card, black caption on top, gameplay below: the viral FB format)
+#                 or full (gameplay fills the whole 9:16 frame, hook text for the first seconds)
+#   reel_seconds  target length; the picker may go from min_seconds to max_seconds
+#   reels_per_file  most reels cut from one recording (a replay-buffer clip gives at most 1)
+#   notes         extra guidance for the clip picker
+
+games:
+  - id: cyberpunk
+    name: Cyberpunk 2077
+    hashtags: ["#Cyberpunk2077", "#NightCity", "#gaming"]
+    cta: "Follow for more Night City chaos"
+    language: pl
+    caption_language: en
+    layout: meme
+    reel_seconds: 15
+    min_seconds: 10
+    max_seconds: 25
+    reels_per_file: 4
+    notes: >
+      First-person action RPG. Best moments: shootouts, katana / mantis blade kills,
+      quickhacks that blow up enemies, explosions, car and motorbike chases and crashes,
+      police (NCPD) chaos, ragdoll physics, funny NPC reactions, glitches, big jumps.
+      Skip inventory, crafting, map, dialogue wheels, long cutscenes and main story spoilers.
+
+  - id: gta6
+    name: GTA 6
+    hashtags: ["#GTA6", "#GTAVI", "#gaming"]
+    cta: "Follow for more GTA 6 moments"
+    language: pl
+    caption_language: en
+    layout: meme
+    reel_seconds: 15
+    min_seconds: 10
+    max_seconds: 25
+    reels_per_file: 4
+    notes: >
+      Open-world crime game. Best moments: police chases, crashes, shootouts, heists,
+      stunts, absurd physics, NPC reactions, realistic or silly game details.
+      Skip menus, map, phone, character customisation and story spoilers.
