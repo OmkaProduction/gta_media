@@ -41,6 +41,36 @@
     "processed": "2026-11-21T02:26:11.393032+00:00",
     "url": "https://kick.com/dasgasd3m/videos/be2c2aad-f224-407d-ba7c-4b3e7c599d80"
   },
+  "emiru:v2948343508": {
+    "finished": true,
+    "offset": 22570.8,
+    "processed": "2026-12-15T17:14:57.800899+00:00",
+    "url": "https://www.twitch.tv/videos/2948343508"
+  },
+  "emiru:v2949262740": {
+    "finished": true,
+    "offset": 25590.0,
+    "processed": "2026-12-11T15:05:27.665921+00:00",
+    "url": "https://www.twitch.tv/videos/2949262740"
+  },
+  "emiru:v2952391742": {
+    "finished": true,
+    "offset": 19500.9,
+    "processed": "2026-12-09T22:38:22.245335+00:00",
+    "url": "https://www.twitch.tv/videos/2952391742"
+  },
+  "emiru:v2954112390": {
+    "finished": true,
+    "offset": 34990.0,
+    "processed": "2026-12-11T00:32:34.070048+00:00",
+    "url": "https://www.twitch.tv/videos/2954112390"
+  },
+  "emiru:v2955788972": {
+    "finished": true,
+    "offset": 34033.0,
+    "processed": "2026-12-14T05:10:12.957181+00:00",
+    "url": "https://www.twitch.tv/videos/2955788972"
+  },
   "lacy:v2930061578": {
     "finished": true,
     "offset": 16928.9,
@@ -181,6 +211,21 @@
   "slot:6b075d598541f09ecba4c6b0:2026-12-09T19:00": "20261209-yourrage-01-lucia-goes-flying-in-a-gta-6-brawl-and-y.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-09T22:00": "20261209-yourrage-02-yourrage-sends-a-gta-6-npc-flying-into-a.mp4",
   "slot:6b075d598541f09ecba4c6b0:2026-12-10T13:00": "20261209-yourrage-03-yourrage-begs-a-gta-6-npc-for-his-basket.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-10T16:00": "20261209-emiru-01-emiru-discovers-gta-6-damage-physics-sho.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-10T19:00": "20261209-emiru-01-emiru-gets-legal-advice-from-a-lawyer-li.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-10T22:00": "20261209-emiru-02-emiru-accidentally-slaps-a-local-in-gta-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-11T13:00": "20261209-emiru-02-emiru-blew-up-the-gate-earlier-for-the-p.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-11T16:00": "20261209-emiru-03-emiru-s-heart-stops-during-a-wild-gta-6-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-11T19:00": "20261209-emiru-04-emiru-s-gta-6-safe-heist-turns-into-a-de.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-11T22:00": "20261210-yourrage-02-yourrage-s-gta-6-motorcycle-ride-goes-ho.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T13:00": "20261210-yourrage-03-yourrage-launches-a-supercar-into-the-sk.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T16:00": "20261211-emiru-01-emiru-gets-chased-through-the-dark-by-gt.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T19:00": "20261211-yourrage-01-yourrage-gets-wrecked-by-traffic-and-sin.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-12T22:00": "20261211-emiru-02-emiru-s-cat-steps-on-the-controller-in-t.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T13:00": "20261211-yourrage-02-yourrage-throws-hands-with-a-random-npc-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T16:00": "20261211-emiru-03-emiru-brags-about-her-stolen-car-in-gta-.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T19:00": "20261211-yourrage-03-yourrage-drags-them-out-of-the-car-and-s.mp4",
+  "slot:6b075d598541f09ecba4c6b0:2026-12-13T22:00": "20261211-yourrage-04-yourrage-gets-wild-right-in-front-of-the.mp4",
   "sypherpk:v2931627858": {
     "finished": true,
     "offset": 15017.6,
@@ -270,5 +315,17 @@
     "offset": 27015.1,
     "processed": "2026-12-09T16:48:00.800078+00:00",
     "url": "https://www.twitch.tv/videos/2947662945"
+  },
+  "yourrage:v2954391037": {
+    "finished": true,
+    "offset": 26358.6,
+    "processed": "2026-12-11T00:20:25.179682+00:00",
+    "url": "https://www.twitch.tv/videos/2954391037"
+  },
+  "yourrage:v2959135788": {
+    "finished": true,
+    "offset": 13992.1,
+    "processed": "2026-12-15T17:12:14.011103+00:00",
+    "url": "https://www.twitch.tv/videos/2959135788"
   }
 }

@@ -95,6 +95,20 @@ streamers:
       SypherPK must be the main focus. Keep it family friendly. Never portray him negatively.
       No logos. English only. Mention SypherPK by name in the hook. No story spoilers without a warning.
 
+  - id: emiru
+    platform: twitch
+    channel: emiru
+    videos_url: https://www.twitch.tv/emiru/videos?filter=archives&sort=time
+    since: 2026-12-01
+    credit: "Emiru on Twitch"
+    hashtags: ["#Emiru", "#GTA6"]
+    cta: "Emiru live on twitch.tv/emiru"
+    notes: >
+      Content Rewards "Emiru $7,500" campaign, $2 per 1K views (listed live 9.12, added for Facebook).
+      Her streams mix hanging out, cosplay and other games with GTA VI: clip only the GTA 6 gameplay part.
+      Emiru must be the main focus. Never portray her negatively, no sexualised framing, no cosplay-only clips.
+      No logos. English only. Mention Emiru by name in the hook. No story spoilers without a warning.
+
   - id: tomo
     platform: youtube
     channel: Tomovids
