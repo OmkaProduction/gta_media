@@ -89,6 +89,12 @@
     "processed": "2026-12-18T05:27:37.359254+00:00",
     "url": "https://www.twitch.tv/videos/2961566328"
   },
+  "emiru:v2962487440": {
+    "finished": false,
+    "offset": 21600.0,
+    "processed": "2026-12-20T23:05:42.262753+00:00",
+    "url": "https://www.twitch.tv/videos/2962487440"
+  },
   "lacy:v2930061578": {
     "finished": true,
     "offset": 16928.9,
@@ -345,5 +351,11 @@
     "offset": 13992.1,
     "processed": "2026-12-15T17:12:14.011103+00:00",
     "url": "https://www.twitch.tv/videos/2959135788"
+  },
+  "yourrage:v2963646800": {
+    "finished": false,
+    "offset": 21600.0,
+    "processed": "2026-12-20T22:57:45.865180+00:00",
+    "url": "https://www.twitch.tv/videos/2963646800"
   }
 }
