@@ -359,9 +359,9 @@
     "url": "https://www.twitch.tv/videos/2963646800"
   },
   "yourrage:v2966399597": {
-    "finished": false,
-    "offset": 21600.0,
-    "processed": "2026-12-23T15:03:12.413804+00:00",
+    "finished": true,
+    "offset": 39267.5,
+    "processed": "2026-12-23T20:49:38.978850+00:00",
     "url": "https://www.twitch.tv/videos/2966399597"
   }
 }
