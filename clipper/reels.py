@@ -63,7 +63,7 @@ def load_games(path: Path = GAMES) -> dict[str, Game]:
         kwargs = {k: v for k, v in raw.items() if k in known}
         kwargs["notes"] = " ".join(str(kwargs.get("notes", "")).split())
         game = Game(**kwargs)
-        if game.layout not in {"meme", "full"}:
+        if game.layout not in {"meme", "meme-wide", "full"}:
             raise ValueError(f"{game.id}: unknown layout {game.layout!r}")
         games[game.id] = game
     return games
@@ -406,7 +406,7 @@ def build_ass(plan: ReelPlan, layout: str, words: list | None = None) -> str:
 
     duration = plan.end - plan.start
     lines = [ASS_HEADER]
-    if layout == "meme":
+    if layout.startswith("meme"):
         lines.append(f"Dialogue: 2,{_ts(0)},{_ts(duration)},Meme,,0,0,0,,{POP}{_escape(plan.caption)}")
     elif plan.hook:
         lines.append(f"Dialogue: 2,{_ts(0)},{_ts(min(2.5, duration))},Hook,,0,0,0,,{POP}{_escape(plan.hook.upper())}")
@@ -426,7 +426,12 @@ def filter_graph(layout: str, ass: Path, duration: float, punch: float | None, h
     pre = f"crop={crop}," if crop else ""
     subs = "subtitles=filename='{}'".format(str(ass).replace("\\", "/").replace("'", r"\'").replace(":", r"\:"))
     bar = render.progress_bar(duration)
-    if layout == "meme":
+    if layout == "meme-wide":
+        # the whole 16:9 frame across the width, so corner HUD (race position, timer) stays visible
+        top = MEME_TOP + 60
+        video = (f"[0:v]{pre}scale=w='trunc({W}*({z})/2)*2':h=-2:eval=frame,crop={W}:'min(ih,{W * 9 // 16 // 2 * 2})',"
+                 f"pad={W}:{H}:0:{top}:white,setsar=1,{subs}{bar}[v]")
+    elif layout == "meme":
         video = (f"[0:v]{pre}scale=w=-2:h='trunc({MEME_GAME_H}*({z})/2)*2':eval=frame,crop={W}:{MEME_GAME_H},"
                  f"pad={W}:{H}:0:{MEME_TOP}:white,setsar=1,{subs}{bar}[v]")
     else:
@@ -524,7 +529,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--game", default="cyberpunk")
     ap.add_argument("--out", default="out")
     ap.add_argument("--max-reels", type=int, default=12, help="most reels in total")
-    ap.add_argument("--layout", choices=["meme", "full"], help="override the game's layout")
+    ap.add_argument("--layout", choices=["meme", "meme-wide", "full"], help="override the game's layout")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
